@@ -1,0 +1,25 @@
+# Data files (too large for GitHub)
+data/*.csv
+data/*.ipynb
+
+# Submissions
+submissions/*.csv
+
+# Figures (optional, can regenerate)
+# figures/*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude internal
+.claude/
